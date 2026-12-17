@@ -1,3 +1,19 @@
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: cookiecutter
+  binnames:
+    - cookiecutter
+    - python3-cookiecutter
+    - python-cookiecutter-doc
+  visiblename: cookiecutter
+  version: 2.6.0
+  origversion: 2.6.0-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - bernat@debian.org
+  categories:
+    - misc
 - repo: alpine_edge
   subrepo: testing
   srcname: py3-cookiecutter
@@ -89,6 +105,22 @@
   summary: A command-line utility that creates projects from project templates
   licenses:
     - BSD-3-Clause
+- repo: parrot
+  subrepo: parrot/main
+  srcname: cookiecutter
+  binnames:
+    - cookiecutter
+    - python3-cookiecutter
+    - python-cookiecutter-doc
+  visiblename: cookiecutter
+  version: 2.6.0
+  origversion: 2.6.0-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - bernat@debian.org
+  categories:
+    - misc
 - repo: debian_13
   subrepo: trixie/main
   srcname: cookiecutter
@@ -183,22 +215,6 @@
     - BSD-3-Clause
   categories:
     - Unspecified
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: cookiecutter
-  binnames:
-    - cookiecutter
-    - python-cookiecutter-doc
-    - python3-cookiecutter
-  visiblename: cookiecutter
-  version: 2.6.0
-  origversion: 2.6.0-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - bernat@debian.org
-  categories:
-    - devel
 - repo: epel_10
   srcname: python-cookiecutter
   binnames:
@@ -256,21 +272,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: python-cookiecutter
-  binnames:
-    - python-cookiecutter-doc
-    - python3-cookiecutter
-  visiblename: python-cookiecutter
-  version: 2.6.0
-  origversion: 2.6.0-3.fc41
-  status: outdated
-  summary: CLI utility to create projects from templates
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: python-cookiecutter
   binnames:
@@ -279,6 +280,21 @@
   visiblename: python-cookiecutter
   version: 2.6.0
   origversion: 2.6.0-4.fc41
+  status: outdated
+  summary: CLI utility to create projects from templates
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: python-cookiecutter
+  binnames:
+    - python-cookiecutter-doc
+    - python3-cookiecutter
+  visiblename: python-cookiecutter
+  version: 2.6.0
+  origversion: 2.6.0-3.fc41
   status: outdated
   summary: CLI utility to create projects from templates
   licenses:
@@ -398,6 +414,19 @@
     - BSD
   categories:
     - dev-util
+- repo: nix_stable_24_11
+  srcname: python311Packages.cookiecutter
+  visiblename: python3.11-cookiecutter
+  version: 2.6.0
+  origversion: null
+  status: outdated
+  summary: Command-line utility that creates projects from project templates
+  maintainers:
+    - louis@kragniz.eu
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python311Packages
 - repo: gentoo
   srcname: dev-util/cookiecutter
   visiblename: dev-util/cookiecutter
@@ -560,21 +589,6 @@
   srcname: python/py-cookiecutter
   binname: py-cookiecutter
   visiblename: py-cookiecutter
-  version: 2.7.1
-  origversion: null
-  status: newest
-  summary: A command-line utility that creates projects from project templates.
-  maintainers:
-    - reneeotten@macports
-    - reneeotten@github
-  licenses:
-    - BSD
-  categories:
-    - python
-- repo: macports
-  srcname: python/py-cookiecutter
-  binname: py310-cookiecutter
-  visiblename: py310-cookiecutter
   version: 2.7.1
   origversion: null
   status: newest
@@ -803,32 +817,6 @@
   licenses:
     - BSD-3-Clause
 - repo: nix_stable_24_11
-  srcname: python311Packages.cookiecutter
-  visiblename: python3.11-cookiecutter
-  version: 2.6.0
-  origversion: null
-  status: outdated
-  summary: Command-line utility that creates projects from project templates
-  maintainers:
-    - louis@kragniz.eu
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - python311Packages
-- repo: nix_stable_24_11
-  srcname: python312Packages.cookiecutter
-  visiblename: python3.12-cookiecutter
-  version: 2.6.0
-  origversion: null
-  status: outdated
-  summary: Command-line utility that creates projects from project templates
-  maintainers:
-    - louis@kragniz.eu
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - python312Packages
-- repo: nix_stable_25_05
   srcname: python312Packages.cookiecutter
   visiblename: python3.12-cookiecutter
   version: 2.6.0
@@ -854,6 +842,19 @@
     - BSD-3-Clause
   categories:
     - python313Packages
+- repo: nix_stable_25_05
+  srcname: python312Packages.cookiecutter
+  visiblename: python3.12-cookiecutter
+  version: 2.6.0
+  origversion: null
+  status: outdated
+  summary: Command-line utility that creates projects from project templates
+  maintainers:
+    - louis@kragniz.eu
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python312Packages
 - repo: nix_stable_25_05
   srcname: cookiecutter
   visiblename: cookiecutter
@@ -866,19 +867,6 @@
   licenses:
     - BSD-3-Clause
 - repo: nix_stable_25_11
-  srcname: python313Packages.cookiecutter
-  visiblename: python3.13-cookiecutter
-  version: 2.6.0
-  origversion: null
-  status: outdated
-  summary: Command-line utility that creates projects from project templates
-  maintainers:
-    - louis@kragniz.eu
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - python313Packages
-- repo: nix_stable_25_11
   srcname: python312Packages.cookiecutter
   visiblename: python3.12-cookiecutter
   version: 2.6.0
@@ -892,6 +880,43 @@
   categories:
     - python312Packages
 - repo: nix_stable_25_11
+  srcname: python313Packages.cookiecutter
+  visiblename: python3.13-cookiecutter
+  version: 2.6.0
+  origversion: null
+  status: outdated
+  summary: Command-line utility that creates projects from project templates
+  maintainers:
+    - louis@kragniz.eu
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python313Packages
+- repo: nix_stable_25_11
+  srcname: cookiecutter
+  visiblename: cookiecutter
+  version: 2.6.0
+  origversion: null
+  status: outdated
+  summary: Command-line utility that creates projects from project templates
+  maintainers:
+    - louis@kragniz.eu
+  licenses:
+    - BSD-3-Clause
+- repo: nix_stable_26_05
+  srcname: python313Packages.cookiecutter
+  visiblename: cookiecutter
+  version: 2.6.0
+  origversion: null
+  status: outdated
+  summary: Command-line utility that creates projects from project templates
+  maintainers:
+    - louis@kragniz.eu
+  licenses:
+    - BSD-3-Clause
+  categories:
+    - python313Packages
+- repo: nix_stable_26_05
   srcname: cookiecutter
   visiblename: cookiecutter
   version: 2.6.0
@@ -915,30 +940,22 @@
     - BSD-3-Clause
   categories:
     - python314Packages
-- repo: nix_stable_26_05
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
   srcname: cookiecutter
+  binnames:
+    - python314-cookiecutter
+    - python313-cookiecutter
+    - cookiecutter-doc
   visiblename: cookiecutter
   version: 2.6.0
-  origversion: null
+  origversion: 2.6.0-4.5
   status: outdated
-  summary: Command-line utility that creates projects from project templates
-  maintainers:
-    - louis@kragniz.eu
-  licenses:
-    - BSD-3-Clause
-- repo: nix_stable_26_05
-  srcname: python313Packages.cookiecutter
-  visiblename: cookiecutter
-  version: 2.6.0
-  origversion: null
-  status: outdated
-  summary: Command-line utility that creates projects from project templates
-  maintainers:
-    - louis@kragniz.eu
+  summary: A command-line utility that creates projects from project templates
   licenses:
     - BSD-3-Clause
   categories:
-    - python313Packages
+    - Unspecified
 - repo: nix_stable_26_11
   srcname: python313Packages.cookiecutter
   visiblename: cookiecutter
@@ -977,17 +994,6 @@
   licenses:
     - BSD-3-Clause
 - repo: nix_unstable
-  srcname: cookiecutter
-  visiblename: cookiecutter
-  version: 2.7.1
-  origversion: null
-  status: newest
-  summary: Command-line utility that creates projects from project templates
-  maintainers:
-    - louis@kragniz.eu
-  licenses:
-    - BSD-3-Clause
-- repo: nix_unstable
   srcname: python314Packages.cookiecutter
   visiblename: cookiecutter
   version: 2.7.1
@@ -1000,6 +1006,17 @@
     - BSD-3-Clause
   categories:
     - python314Packages
+- repo: nix_unstable
+  srcname: cookiecutter
+  visiblename: cookiecutter
+  version: 2.7.1
+  origversion: null
+  status: newest
+  summary: Command-line utility that creates projects from project templates
+  maintainers:
+    - louis@kragniz.eu
+  licenses:
+    - BSD-3-Clause
 - repo: nix_unstable
   srcname: python313Packages.cookiecutter
   visiblename: cookiecutter
@@ -1041,54 +1058,6 @@
     - BSD
   categories:
     - System/Libraries
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: cookiecutter
-  binnames:
-    - python314-cookiecutter
-    - python313-cookiecutter
-    - cookiecutter-doc
-  visiblename: cookiecutter
-  version: 2.6.0
-  origversion: 2.6.0-4.4
-  status: outdated
-  summary: A command-line utility that creates projects from project templates
-  licenses:
-    - BSD-3-Clause
-  categories:
-    - Unspecified
-- repo: parrot
-  subrepo: parrot/main
-  srcname: cookiecutter
-  binnames:
-    - cookiecutter
-    - python3-cookiecutter
-    - python-cookiecutter-doc
-  visiblename: cookiecutter
-  version: 2.6.0
-  origversion: 2.6.0-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - bernat@debian.org
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: cookiecutter
-  binnames:
-    - cookiecutter
-    - python3-cookiecutter
-    - python-cookiecutter-doc
-  visiblename: cookiecutter
-  version: 2.6.0
-  origversion: 2.6.0-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - bernat@debian.org
-  categories:
-    - misc
 - repo: pkgsrc_2026_2
   srcname: devel/py-cookiecutter
   binname: py313-cookiecutter
@@ -1123,6 +1092,22 @@
   summary: Command-line utility that creates projects from project templates
   maintainers:
     - gde@llew.me
+  categories:
+    - devel
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: cookiecutter
+  binnames:
+    - cookiecutter
+    - python-cookiecutter-doc
+    - python3-cookiecutter
+  visiblename: cookiecutter
+  version: 2.6.0
+  origversion: 2.6.0-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - bernat@debian.org
   categories:
     - devel
 - repo: pypi
