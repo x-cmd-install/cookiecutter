@@ -30,8 +30,8 @@ Overall score: **5.2 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (0/10) — Found 0/28 approved changesets -- score normalized to 0
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,202 · **Forks**: 2,316 · **Open issues**: 901 · **Contributors**: 291
+- **Stars**: 25,203 · **Forks**: 2,317 · **Open issues**: 902 · **Contributors**: 291
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 758 · **Open PRs**: 113 · **Closed issues**: 667 · **Open issues**: 234 · **Commits**: 3143
+- **Releases**: 31 · **Merged PRs**: 758 · **Open PRs**: 114 · **Closed issues**: 667 · **Open issues**: 235 · **Commits**: 3143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 16 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 22 | 0 | 1 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 31 | 0 | 2 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 48 | 0 | 4 | 0 |
-| 360d | 2025-12-27 | 2 | 2 | 72 | 2 | 14 | 36 |
-| last720d | 2025-01-01 | 2 | 14 | 86 | 9 | 22 | 59 |
+| 30d | 2026-11-23 | 0 | 0 | 14 | 0 | 1 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 23 | 0 | 2 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 32 | 0 | 3 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 49 | 0 | 5 | 0 |
+| 360d | 2025-12-28 | 2 | 2 | 73 | 2 | 15 | 36 |
+| last720d | 2025-01-02 | 2 | 14 | 87 | 9 | 23 | 59 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cookiecutter lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:50:37Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:06:16Z._
