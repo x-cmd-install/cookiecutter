@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 25,205 · **Forks**: 2,319 · **Open issues**: 902 · **Contributors**: 291
+- **Stars**: 25,204 · **Forks**: 2,321 · **Open issues**: 902 · **Contributors**: 291
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 758 · **Open PRs**: 117 · **Closed issues**: 667 · **Open issues**: 235 · **Commits**: 3143
+- **Releases**: 31 · **Merged PRs**: 758 · **Open PRs**: 119 · **Closed issues**: 667 · **Open issues**: 235 · **Commits**: 3143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 14 | 0 | 1 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 25 | 0 | 2 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 35 | 0 | 3 | 0 |
-| last180d | 2026-07-01 | 0 | 0 | 51 | 0 | 5 | 0 |
-| 360d | 2026-01-02 | 2 | 2 | 76 | 2 | 15 | 36 |
-| last720d | 2025-01-07 | 2 | 14 | 90 | 9 | 23 | 59 |
+| 30d | 2026-11-29 | 0 | 0 | 16 | 0 | 1 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 26 | 0 | 2 | 0 |
+| 90d | 2026-09-30 | 0 | 0 | 37 | 0 | 3 | 0 |
+| last180d | 2026-07-02 | 0 | 0 | 53 | 0 | 5 | 0 |
+| 360d | 2026-01-03 | 2 | 1 | 78 | 2 | 15 | 36 |
+| last720d | 2025-01-08 | 2 | 14 | 92 | 9 | 23 | 59 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cookiecutter lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:41:44Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:17:27Z._
